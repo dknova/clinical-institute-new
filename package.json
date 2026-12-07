@@ -1,0 +1,12 @@
+{
+  "name": "clinical-institute",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scroll-driven WebGL landing page for Clinical Institute",
+  "scripts": {
+    "dev": "npx --yes serve . -l 3000",
+    "start": "npx --yes serve . -l 3000",
+    "build": "node -e \"console.log('Static website: no build required')\""
+  },
+  "license": "UNLICENSED"
+}
